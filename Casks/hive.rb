@@ -6,25 +6,25 @@ cask "hive" do
     end
   end
 
-  version "1.1.7"
+  version "1.2.0"
 
   on_macos do
     on_arm do
-      sha256 "bb3f9ece1f9e8bd3ee6898bde7f50a0a14a700c69bb262d270813701b1845088"
+      sha256 "d534714b7c1666b7c80110933295ef51b4378b4bca3dc7e9994cb12f88576c7f"
       url "https://github.com/SadriShehu/hive/releases/download/v#{version}/hive_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "99b8693ac3eec40c1ffe088f9e6afb6cec2d901ba67b2f26395d53f6449af1c3"
+      sha256 "b7cd97353d914e66f385da56bb79b23f58bdb3851315831e7a1ba36922ddfc98"
       url "https://github.com/SadriShehu/hive/releases/download/v#{version}/hive_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "409987f03073c5ca1fbb6238be474a043f7a0632df9e1b3bdb707d888a7ecc06"
+      sha256 "f91cc6d09a6d43b596b56bd095ff7efba2ba0e275245b42371a379007ad91692"
       url "https://github.com/SadriShehu/hive/releases/download/v#{version}/hive_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "538fcd0b5b45b1215e96459cbbce000b17d67ea4328cc947d240228aee4cc326"
+      sha256 "21f5fbcaaf406e4803a21f8e900304e1a80ff433d7f24ab6b6cef0a0b4ea8c50"
       url "https://github.com/SadriShehu/hive/releases/download/v#{version}/hive_#{version}_linux_amd64.tar.gz"
     end
   end
